@@ -14,7 +14,9 @@ Singleton Structure
   - static getInstance()
 
   Why Constructor Private:
-  - Prevents users from creating objects directly. 
+  - Prevents users from creating objects directly.  (Eg. Logger log; //Error)
+  Why delete copy/move constructor?
+  - Copy of the instance is not allowd, Move of the instance is not   allowed, because it could create invalid move semantics.
 
   Problems:
 
@@ -36,3 +38,16 @@ Singleton can be acceptable for:
 
 But avoid using Singleton just because you want easy global access.
 
+Objective: Only one object should exist in the application
+
+# Medium Questions
+  What problem does Singleton solve?
+  Why should the constructor be private?
+  Why do we delete the copy constructor and copy assignment operator?
+  What is Meyers Singleton?
+  Is Singleton thread-safe in C++?
+  What is lazy initialization?
+  What is the difference between static object and dynamically allocated Singleton?
+  Can Singleton cause memory leaks?
+  Why is Singleton considered an anti-pattern sometimes?
+  How would you test a class that depends on a Singleton?

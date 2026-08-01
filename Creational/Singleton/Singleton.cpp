@@ -14,6 +14,7 @@ Singleton::~Singleton()
 
 Singleton& Singleton::getInstance()
 {
+    _counter++;
     static Singleton instance;
     return instance;
 }
@@ -21,4 +22,5 @@ Singleton& Singleton::getInstance()
 void Singleton::showMessage()
 {
     cout<<"Singleton Class Message"<<endl;
+    cout<<"Counter: "<<_counter<<endl;
 }
